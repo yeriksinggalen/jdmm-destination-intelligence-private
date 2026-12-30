@@ -10,6 +10,9 @@ const obs={
  strict_training100:{label:'100% training',short:'100%',color:'#125465',rank:3}
 };
 const metrics={
+ trip_2023:{title:'Domestic trips — 2023',note:'Total domestic destination journeys, not unique visitors.',format:compact},
+ trip_2024:{title:'Domestic trips — 2024',note:'Total domestic destination journeys, not unique visitors.',format:compact},
+ trip_2026_jan_oct:{title:'Domestic trips — Jan–Oct 2026',note:'Partial year; not comparable to full-year totals.',format:compact},
  trip_2025:{title:'Domestic trips — 2025',note:'Total domestic destination journeys, not unique visitors.',format:compact},
  growth_2025_pct:{title:'Annual change — 2024–2025',note:'Full-year growth; a descriptive change, not an effect estimate.',format:pct},
  growth_jan_oct_2026_pct:{title:'Comparable Jan–Oct change',note:'2026 versus 2025, equal ten-month periods.',format:pct},
@@ -30,7 +33,7 @@ function render(){
  const max=Math.max(1,...rows.map(r=>Math.abs(val(r))));
  const legend=metric==='digital_observability'?Object.values(obs).map(v=>`<span><i class="dot" style="background:${v.color}"></i>${esc(v.label)}</span>`).join(''):`<span><i class="dot" style="background:#167d79"></i>Positive / recorded</span>${metric.includes('growth')?'<span><i class="dot" style="background:#b75262"></i>Negative change</span>':''}`;
  $('legend').innerHTML=legend;
- if(!filtered.length){$('province-list').innerHTML='<p class="empty">No provinces match. Try a different search or region.</p>';return;}
+ if(!filtered.length){$('province-list').innerHTML='<p class="empty">No provinces match. Try a different search or region.</p>';if(window.updateProvinceMap)window.updateProvinceMap({metric,cfg,filtered,selected,obs,rows,val});return;}
  if(!filtered.some(r=>r.code===selected.code))selected=filtered[0];
  $('province-list').innerHTML=filtered.map(r=>{
  const active=r.code===selected.code,v=val(r),width=metric==='digital_observability'?(v+1)*25:Math.max(v===0?0:2,Math.abs(v)/max*100),color=metric==='digital_observability'?obs[r[metric]].color:v<0?'#b75262':'#167d79';
@@ -38,9 +41,10 @@ function render(){
  }).join('');
  document.querySelectorAll('.province-row').forEach(b=>b.addEventListener('click',()=>{selected=rows.find(r=>r.code===b.dataset.code);document.querySelectorAll('.province-row').forEach(a=>{a.classList.toggle('active',a===b);if(a===b)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});detail();}));
  detail();
+ if(window.updateProvinceMap)window.updateProvinceMap({metric,cfg,filtered,selected,obs,rows,val});
 }
 function detail(){
- const r=selected,o=obs[r.digital_observability];$('province-title').textContent=title(r.province);$('province-region').textContent=r.region.toUpperCase()+' · '+r.code;$('province-class').textContent=o.label;
+ const r=selected,o=obs[r.digital_observability];if(window.selectProvinceOnMap)window.selectProvinceOnMap(r.code);$('province-title').textContent=title(r.province);$('province-region').textContent=r.region.toUpperCase()+' · '+r.code;$('province-class').textContent=o.label;
  const items=[['2025 trips',num(r.trip_2025)],['2025 change',pct(r.growth_2025_pct)],['Jan–Oct 2026 trips',num(r.trip_2026_jan_oct)],['Comparable change',pct(r.growth_jan_oct_2026_pct)],['Positive training weeks',r.positive_training_weeks+' / '+r.training_weeks],['National trip share',r.share_2025_pct.toFixed(2)+'%'],['KEN scheduled starts',num(r.scheduled_2025)],['LAKIN-listed matches',num(r.matched_lakin_2025)],['Strict name links',num(r.strict_name_links)],['Jan–Oct 2025 trips',num(r.trip_2025_jan_oct)]];
  $('detail-grid').innerHTML=items.map(([label,value])=>`<div class="detail-item"><span>${esc(label)}</span><strong>${esc(value)}</strong></div>`).join('');
  const max=Math.max(r.trip_2023,r.trip_2024,r.trip_2025);
@@ -73,5 +77,5 @@ const captions={
 document.querySelectorAll('.vtab').forEach(b=>b.addEventListener('click',()=>{
  document.querySelectorAll('.vtab').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-selected',x===b?'true':'false');});const v=b.dataset.v;const p='assets/vos-'+v+'.png';$('vos-image').src=p;$('vos-image').alt='Native VOSviewer '+v+' visualization';$('vos-full').href=p;$('vos-caption').textContent=captions[v];
 }));
-render();monthly();forecast();
+window.refreshProvinceExplorer=render;render();monthly();forecast();
 })();

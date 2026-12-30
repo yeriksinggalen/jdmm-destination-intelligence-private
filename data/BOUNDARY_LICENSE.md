@@ -1,0 +1,6 @@
+# OpenStreetMap-derived province display geometry
+The file indonesia-province-boundaries-odbl.geojson is a derived database under the Open Database License 1.0 (ODbL): https://opendatacommons.org/licenses/odbl/1-0/.
+Attribution: © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Source: ahsa29/kpu-osm-boundaries-2026, national map version 2026-10-10b derived from Geofabrik Indonesia snapshot 9 October 2026, with OSM land polygon corrections.
+Original source: https://ahsa29.github.io/kpu-osm-boundaries-2026/data/2026-10-10b/MapNational.geojson
+Upstream data license: https://github.com/ahsa29/kpu-osm-boundaries-2026/blob/main/DATA_LICENSE.md
+Changes: matched all 38 province names to BPS aggregate codes, retained original source name and ISO-like code, attempted 0.008-degree display simplification, repaired invalid simplified geometry via make_valid and polygonal extraction where appropriate, accepted only valid polygonal geometry with per-province area change <1.5%; retained original shapes otherwise (Kepulauan Riau). See code/prepare_boundaries.py. Exact geometry is separately licensed; statistics in province-aggregates.csv remain separate. The public map is for geographical visualization, not a legal boundary source or event point-location dataset. BIG survey geometry from the research project is not redistributed.
