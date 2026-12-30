@@ -1,0 +1,7 @@
+phase,model,n,mape,wape
+blocked_validation_2025,Seasonal naive,48,17.475172,15.238493
+blocked_validation_2025,BPS seasonal growth,48,13.465686,14.697641
+blocked_validation_2025,BPS + lagged Trends,48,13.418571,14.541764
+frozen_holdout_2026,Seasonal naive,40,9.870192,9.036943
+frozen_holdout_2026,BPS seasonal growth,40,17.64119,14.877385
+frozen_holdout_2026,BPS + lagged Trends,40,17.787291,15.087224
