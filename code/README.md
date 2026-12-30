@@ -1,6 +1,6 @@
 # Reproducibility guide
 
-This public release contains derived aggregate facts only. The executable script validates the released snapshot; it does not claim to redo network retrieval or forecast model estimation from inputs that are not redistributed.
+This public release contains derived aggregate facts only. The executable scripts validate the released snapshot and reproduce forecast and descriptive model estimation from released derived features. They do not claim to redo network retrieval from original inputs that are not redistributed.
 
 ## Source reacquisition
 
@@ -17,3 +17,20 @@ python3 code/reproduce_aggregates.py
 ```
 
 The expected published snapshot contains 38 provinces, 46 published months, consistent national/province sums, 4 digitally eligible provinces, 110 scheduled KEN starts, 99 LAKIN-listed matches, and 52 verified event-name links spanning 27 provinces. The 2026 forecast comparison is based on 40 paired observations. For source revisions, reacquire and recalculate rather than overwriting with assumed values.
+
+## Re-estimation from released derived data
+
+The expanded public snapshot includes the 456-row province-month panel, digital-observability coverage, 132 paired feature records, all model-derived sensitivity predictions and evaluation rows. See [data dictionary and provenance](../data/analysis/README.md). Source downloads, individual or supplier identities, source screenshots, and exact private research geography are not redistributed. These scripts reproduce the actual model calculations using the released transformed data rather than requiring raw third-party downloads.
+
+With an isolated Python virtual environment:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r code/requirements.txt
+python3 code/reproduce_aggregates.py
+python3 code/reproduce_forecasts.py
+python3 code/reproduce_descriptive.py
+```
+
+Each executable validates its output against the accompanying released CSV. Model fitting is retrospective, not vintage real-time. The original editable methodology drawing was produced in Draw.io and is available alongside the public diagram.

@@ -18,3 +18,7 @@ Kemenpar: official KEN 2025 calendar, LAKIN 2025 and 2025 contract monitoring re
 BIG province geometry is linked to the official portal, not redistributed. The interactive geographic choropleth instead uses the separate open-licensed OpenStreetMap-derived province boundary dataset from October 2026. All 38 province identities match the BPS aggregates; display geometry is available separately as ODbL 1.0 with provenance in data/BOUNDARY_LICENSE.md. The map is a display reference, not a legal boundary source. Leaflet 1.9.4 is distributed under its accompanying BSD 2-Clause license. Native VOSviewer images are derived scoped analysis outputs; source article files and text corpus are not redistributed. Decorative hero illustration is AI-generated and not evidence.
 
 Source providers retain their respective rights; data may be revised. No provider endorses this independent site.
+
+## Re-estimation and complete safe supporting data
+
+The public data folder now includes a full province-month analysis panel and separately derived forecast feature/result tables. All 252 retrospective evaluation rows and 60 descriptive model sensitivity rows can be reproduced using the supplied Python model scripts, with the required package versions listed. See [the data dictionary](data/analysis/README.md), [file checksums](data/analysis/MANIFEST.json) and [reproducibility guide](code/README.md). The original editable Draw.io research workflow is in `assets/methods`. Protected source documents and confidential reviewer evidence are not included.

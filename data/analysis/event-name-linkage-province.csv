@@ -1,0 +1,39 @@
+province,calendar_listed_events,LAKIN_named_events,strict_contract_bundle_linked_event_count,strict_contract_bundle_linked_LAKIN_named_count,any_strict_named_link,evidence_status
+ACEH,2,2,1,1,1,at least one verified name in observed 11 source contracts
+BALI,7,7,5,5,1,at least one verified name in observed 11 source contracts
+BANTEN,3,3,2,2,1,at least one verified name in observed 11 source contracts
+BENGKULU,1,1,1,1,1,at least one verified name in observed 11 source contracts
+DI YOGYAKARTA,4,3,2,2,1,at least one verified name in observed 11 source contracts
+DKI JAKARTA,4,4,2,2,1,at least one verified name in observed 11 source contracts
+GORONTALO,2,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+JAMBI,1,1,1,1,1,at least one verified name in observed 11 source contracts
+JAWA BARAT,3,3,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+JAWA TENGAH,8,8,3,3,1,at least one verified name in observed 11 source contracts
+JAWA TIMUR,11,11,7,7,1,at least one verified name in observed 11 source contracts
+KALIMANTAN BARAT,2,2,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+KALIMANTAN SELATAN,3,3,3,3,1,at least one verified name in observed 11 source contracts
+KALIMANTAN TENGAH,1,1,1,1,1,at least one verified name in observed 11 source contracts
+KALIMANTAN TIMUR,1,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+KALIMANTAN UTARA,1,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+KEP. BANGKA BELITUNG,1,1,1,1,1,at least one verified name in observed 11 source contracts
+KEP. RIAU,1,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+LAMPUNG,2,2,1,1,1,at least one verified name in observed 11 source contracts
+MALUKU,2,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+MALUKU UTARA,3,2,2,2,1,at least one verified name in observed 11 source contracts
+NUSA TENGGARA BARAT,4,4,3,3,1,at least one verified name in observed 11 source contracts
+NUSA TENGGARA TIMUR,4,4,1,1,1,at least one verified name in observed 11 source contracts
+PAPUA,1,1,1,1,1,at least one verified name in observed 11 source contracts
+PAPUA BARAT,1,1,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+PAPUA BARAT DAYA,0,0,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+PAPUA PEGUNUNGAN,1,1,1,1,1,at least one verified name in observed 11 source contracts
+PAPUA SELATAN,1,0,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+PAPUA TENGAH,1,1,1,1,1,at least one verified name in observed 11 source contracts
+RIAU,4,3,3,3,1,at least one verified name in observed 11 source contracts
+SULAWESI BARAT,2,2,1,1,1,at least one verified name in observed 11 source contracts
+SULAWESI SELATAN,4,4,1,1,1,at least one verified name in observed 11 source contracts
+SULAWESI TENGAH,4,4,1,1,1,at least one verified name in observed 11 source contracts
+SULAWESI TENGGARA,2,2,1,1,1,at least one verified name in observed 11 source contracts
+SULAWESI UTARA,2,2,1,1,1,at least one verified name in observed 11 source contracts
+SUMATERA BARAT,9,5,0,0,0,no strictly matched event in observed 11 source contracts; not evidence of no digital promotion
+SUMATERA SELATAN,3,3,2,2,1,at least one verified name in observed 11 source contracts
+SUMATERA UTARA,4,3,3,3,1,at least one verified name in observed 11 source contracts

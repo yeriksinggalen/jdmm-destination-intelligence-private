@@ -1,0 +1,184 @@
+[
+  {
+    "file": "coverage-cohorts.csv",
+    "rows": 4,
+    "columns": [
+      "year",
+      "months",
+      "all_trips",
+      "four_term_trips",
+      "three_term_trips",
+      "four_term_pct"
+    ],
+    "bytes": 380,
+    "sha256": "c222be464621e862517740afcd76917d16e56d9c182befefbe21eb1985259639"
+  },
+  {
+    "file": "descriptive-associations.csv",
+    "rows": 60,
+    "columns": [
+      "scope",
+      "outcome",
+      "exposure",
+      "n",
+      "clusters",
+      "coefficient",
+      "se",
+      "ci95_lo",
+      "ci95_hi",
+      "p",
+      "r2"
+    ],
+    "bytes": 7045,
+    "sha256": "7bdb297767d81867ba15c0b13d1d8ae222b8053cfef1f54c34a3d907de773aa1"
+  },
+  {
+    "file": "descriptive-matched-sensitivity.csv",
+    "rows": 12,
+    "columns": [
+      "outcome",
+      "exposure",
+      "n",
+      "clusters",
+      "coefficient",
+      "se",
+      "ci95_lo",
+      "ci95_hi",
+      "p"
+    ],
+    "bytes": 1113,
+    "sha256": "2d3888c2d0c31781ee85c948b529aa1f1073bd87ee0251e79b394a594ae53dcc"
+  },
+  {
+    "file": "digital-observability-audit.csv",
+    "rows": 38,
+    "columns": [
+      "province",
+      "term",
+      "total_weeks",
+      "positive_weeks",
+      "reported_zero_weeks",
+      "coverage_pct",
+      "training_complete_weeks",
+      "training_positive_weeks",
+      "training_coverage_pct",
+      "holdout_complete_or_boundary_weeks",
+      "holdout_positive_weeks",
+      "eligible90_training",
+      "fully_observed_training",
+      "coverage_group"
+    ],
+    "bytes": 4217,
+    "sha256": "0c2e80e1f5e2f75d64c01e942855b1ddc20c2e71fc3ef645a94b5ced4756622d"
+  },
+  {
+    "file": "event-name-linkage-province.csv",
+    "rows": 38,
+    "columns": [
+      "province",
+      "calendar_listed_events",
+      "LAKIN_named_events",
+      "strict_contract_bundle_linked_event_count",
+      "strict_contract_bundle_linked_LAKIN_named_count",
+      "any_strict_named_link",
+      "evidence_status"
+    ],
+    "bytes": 3750,
+    "sha256": "b1c6df5bf8b6d45b7af4facd6b0919fb2411ff69d6a7b86474e1510fecd5ca00"
+  },
+  {
+    "file": "forecast-evaluation.csv",
+    "rows": 252,
+    "columns": [
+      "cohort",
+      "phase",
+      "alpha",
+      "model",
+      "province",
+      "train_n",
+      "n",
+      "MAE_trips",
+      "RMSE_trips",
+      "MAPE_pct",
+      "WAPE_pct",
+      "MAE_log_points",
+      "bias_log_points"
+    ],
+    "bytes": 40198,
+    "sha256": "5bd901f247ca88129e79e420e432abd07b5e9459b20e8a05f9b2b7e97977ca2f"
+  },
+  {
+    "file": "paired-forecast-features.csv",
+    "rows": 132,
+    "columns": [
+      "province",
+      "period",
+      "year",
+      "month",
+      "actual",
+      "prior_year",
+      "y100log",
+      "lag_period",
+      "lag_comparison_period",
+      "lag_complete_weeks",
+      "lag_positive_weeks",
+      "prior_lag_complete_weeks",
+      "prior_lag_positive_weeks",
+      "gt_lag_growth",
+      "gt_lag_growth_positive_only",
+      "lag_bps_yoy"
+    ],
+    "bytes": 19212,
+    "sha256": "7990f9b91b6c5bca4e347447f2963f83f32519745fe186cefc8cdb8824e7fe11"
+  },
+  {
+    "file": "province-month-panel.csv",
+    "rows": 456,
+    "columns": [
+      "province",
+      "month",
+      "trips_2023",
+      "trips_2024",
+      "trips_2025",
+      "trips_2026",
+      "event_count",
+      "start_count",
+      "event_days",
+      "top10_count",
+      "event_any",
+      "event_day_pct",
+      "yoy_2025_pct",
+      "yoy_2024_pct",
+      "log_yoy_2025",
+      "log_yoy_2024",
+      "log_accel",
+      "yoy_delta_pp",
+      "log_yoy_2026",
+      "pct_national_trips_2025",
+      "lakin_active",
+      "lakin_starts",
+      "lakin_days",
+      "lakin_any"
+    ],
+    "bytes": 103656,
+    "sha256": "10f520d140bb3bbdb083798acad7e5fbfdf0a8c1c3a7720b9fe59447b7aef37e"
+  },
+  {
+    "file": "retrospective-predictions.csv",
+    "rows": 2169,
+    "columns": [
+      "province",
+      "period",
+      "actual",
+      "prior_year",
+      "predicted",
+      "model",
+      "cohort",
+      "phase",
+      "alpha",
+      "train_n"
+    ],
+    "bytes": 310329,
+    "sha256": "8a3d823c5103cf670044ac299d4fe709c67b6165ed0fa970480b3ccf711c9014"
+  }
+]

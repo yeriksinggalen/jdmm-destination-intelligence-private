@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" scale="3" border="0">
+  <diagram name="Methodology" id="BC77acQR1haHkG8j-Gnc">
+    <mxGraphModel dx="1746" dy="1054" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;fontSize=25;fontColor=#000000;fontStyle=1;" value="&lt;b&gt;Research design and analytical boundaries&lt;/b&gt;" vertex="1">
+          <mxGeometry height="38" width="1140" x="30" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Destination-promotion programme&lt;/b&gt;&lt;br&gt;&lt;br&gt;KEN 2025: 110 listed; 99 named as held&lt;br&gt;Scheduled register dates retained&lt;br&gt;&lt;br&gt;11 explicit social-media bundles in official contract monitoring; no event-level spend or exposure" vertex="1">
+          <mxGeometry height="200" width="360" x="30" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Digital observability&lt;/b&gt;&lt;br&gt;&lt;br&gt;38 prespecified destination query terms&lt;br&gt;Google Trends Travel: 200 weeks&lt;br&gt;10 common-anchor batches&lt;br&gt;&lt;br&gt;90% training-only reporting gate: 4 provinces" vertex="1">
+          <mxGeometry height="200" width="360" x="420" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Tourism demand&lt;/b&gt;&lt;br&gt;&lt;br&gt;Official BPS destination trips&lt;br&gt;38 provinces × 46 reported months&lt;br&gt;January 2023–October 2026&lt;br&gt;&lt;br&gt;Trips, not unique persons or conversions" vertex="1">
+          <mxGeometry height="200" width="360" x="810" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=20;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Source validation and provincial harmonisation&lt;/b&gt;&lt;br&gt;BPS province-code crosswalk to BIG boundaries (QGIS); retain missing values, scheduled dates and source distinctions." vertex="1">
+          <mxGeometry height="83" width="920" x="140" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Descriptive programme sensitivity&lt;/b&gt;&lt;br&gt;&lt;br&gt;Province-month scheduled KEN intensity vs LAKIN-matched held names using scheduled timing; fixed-effects descriptive comparison, not causal attribution." vertex="1">
+          <mxGeometry height="144" width="520" x="50" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=19;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Retrospective forecast comparison&lt;/b&gt;&lt;br&gt;&lt;br&gt;Baseline demand history vs lagged search signal; 2026 paired holdout for four eligible provinces; no archived vintage or real-time forecasting claim." vertex="1">
+          <mxGeometry height="144" width="520" x="630" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#252525;strokeWidth=1.4;fontColor=#000000;fontFamily=Times New Roman;fontSize=20;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;Interpretation and limits&lt;/b&gt;&lt;br&gt;&lt;br&gt;Separate programme input, observable search interest and realized trip demand. Sparse indices do not establish zero intent. Contract bundles do not identify event-level exposure or ROI. Associations are not causal." vertex="1">
+          <mxGeometry height="114" width="950" x="125" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-9" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-10" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-11" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-12" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-13" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-14" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-15" edge="1" parent="1" source="eQvIG1-AFdRNt-uvi-jc-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#303030;strokeWidth=1.7;endArrow=block;endFill=1;" target="eQvIG1-AFdRNt-uvi-jc-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQvIG1-AFdRNt-uvi-jc-16" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;fontStyle=0;" value="Source: BPS; Ministry of Tourism (KEN register, LAKIN and contract monitoring); Google Trends; BIG. Method design: author synthesis; Draw.io." vertex="1">
+          <mxGeometry height="40" width="1150" x="25" y="765" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
